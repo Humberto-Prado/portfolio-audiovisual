@@ -1,0 +1,239 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b0f14;
+  color: #f0f4f8;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #0b0f14;
+  text-align: center;
+  z-index: 100;
+  padding: 1.2rem 0 0.7rem 0;
+}
+
+.main-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.main-subtitle {
+  color: #0f8cc8;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+/* Portfolio section */
+.portfolio {
+  max-width: 900px;
+  margin: 120px auto 0 auto;
+  padding: 0 1rem 80px 1rem;
+}
+
+.portfolio-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.tab-btn {
+  background: #1a1f27;
+  color: #f0f4f8;
+  border: none;
+  padding: 0.7rem 1.3rem;
+  border-radius: 8px 8px 0 0;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: #005f9e;
+  color: #fff;
+}
+
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Video cards */
+.videos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.video-card {
+  background: #1a1f27;
+  border-radius: 12px;
+  padding: 1rem;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.video-title {
+  color: #0f8cc8;
+  font-size: 1.1rem;
+  margin: 10px 0 4px 0;
+  font-weight: 500;
+  text-align: center;
+}
+
+.video-divider {
+  border: none;
+  height: 1px;
+  background: #0f8cc8;
+  width: 100%;
+  margin: 0 0 10px 0;
+}
+
+.video-desc {
+  color: #f0f4f8;
+  text-align: justify;
+  font-size: 0.98rem;
+}
+
+.video-desc strong {
+  color: #0f8cc8;
+}
+
+.sobre-content {
+  max-width: 700px;
+  margin: auto;
+  color: #f0f4f8;
+  text-align: center;
+}
+
+.sobre-content h3 {
+  color: #0f8cc8;
+  margin-bottom: 0.5rem;
+}
+
+/* Profile section styles */
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 4px solid #0f8cc8;
+  box-shadow: 0 4px 20px rgba(15, 140, 200, 0.3);
+}
+
+.profile-name {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #f0f4f8;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.profile-title {
+  font-size: 1.4rem;
+  color: #0f8cc8;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.profile-description {
+  max-width: 600px;
+  text-align: justify;
+  line-height: 1.7;
+}
+
+.profile-description p {
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+}
+
+/* Footer */
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  background: #191919;
+  z-index: 10;
+  color: #888;
+  text-align: center;
+  font-size: 14px;
+  padding: 6px 0;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .main-title {
+    font-size: 1.1rem;
+  }
+  
+  .main-subtitle {
+    font-size: 0.95rem;
+  }
+  
+  .portfolio {
+    margin-top: 90px;
+    padding: 0 0.2rem 80px 0.2rem;
+  }
+  
+  .portfolio-tabs {
+    gap: 0.1rem;
+  }
+  
+  .tab-btn {
+    font-size: 0.93rem;
+    padding: 0.5rem 0.7rem;
+  }
+  
+  .video-card {
+    width: 98vw;
+    max-width: 340px;
+  }
+  
+  /* Profile responsive styles */
+  .profile-image {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .profile-name {
+    font-size: 1.8rem;
+  }
+  
+  .profile-title {
+    font-size: 1.2rem;
+  }
+  
+  .profile-section {
+    padding: 1rem 0.5rem;
+  }
+}
